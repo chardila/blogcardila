@@ -55,7 +55,7 @@
 		"autoprefixer": "^10.7.1",
 		"pagefind": "^1.6.0",
 		"prettier": "^3.10.3",
-		"prettier-plugin-astro": "0.14.1",
+		"prettier-plugin-astro": "1.1.2",
 		"prettier-plugin-tailwindcss": "^0.8.1",
 		"reading-time": "^1.5.0",
 		"tailwindcss": "^4.3.3",
